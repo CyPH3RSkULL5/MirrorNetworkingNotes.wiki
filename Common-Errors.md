@@ -3,3 +3,6 @@
 
 ## Events
 1. If you are using actions you have to do `using system`
+
+## Other
+1. In order to use ToList() you need to import using `System.Linq;`
