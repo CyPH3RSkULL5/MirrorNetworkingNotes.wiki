@@ -13,6 +13,7 @@ There are 2 ways to sync transforms, positions, and rotations.
 Mirror component
 Add a network transform component to the player. This will do all the server calculations.
 
-Scripting Manually
+Client Authority - Whether the client has authority to move the object
 
+In your script change `MonoBehaviour` to `Network Behaviour`
 
