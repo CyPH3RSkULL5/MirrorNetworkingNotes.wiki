@@ -1,6 +1,6 @@
 # Creating a Player Controller Script
 
-Pre-Recs 
+### Pre-Recs 
 
 1. Basic Scene Setup
 2. Player Prefab
@@ -10,10 +10,11 @@ Pre-Recs
 
 There are 2 ways to sync transforms, positions, and rotations.
 
-Mirror component
+**Mirror component**
+
 Add a network transform component to the player. This will do all the server calculations.
 
-Client Authority - Whether the client has authority to move the object
+**Client Authority** - Whether the client has authority to move the object
 
 In your script change `MonoBehaviour` to `Network Behaviour`
 
