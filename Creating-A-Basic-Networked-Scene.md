@@ -15,5 +15,11 @@ Download:(other project link with sprites) for some basic assets
 
 **Every networkable object needs a NetworkIdentity component attached** This is what tells the server what type of object it is.
 
+5. place the player prefab into the networkmanager script.
+
+Once this last part is done you can build a client and connect on your LAN. Congrats you have just successfully made a multiplayer game! While we have this working there are still some issues like players spawning on top of each other and no gameplay. The next page will instruct how to make a player controller and we can code in movement.
+
+[link to networked player controller script]
+
 
 
