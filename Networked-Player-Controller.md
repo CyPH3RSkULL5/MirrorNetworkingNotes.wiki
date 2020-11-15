@@ -16,5 +16,11 @@ Add a network transform component to the player. This will do all the server cal
 
 **Client Authority** - Whether the client has authority to move the object
 
-In your script change `MonoBehaviour` to `Network Behaviour`
+In your script change `MonoBehaviour` to `Network Behaviour` and add `using Mirror` to the top.
+
+Now we can check if the client has authority over the object
+
+`if (!hasAuthority){ return; }`
+
+The `[Client]` attribute will make sure that this method is only called on the client.
 
