@@ -1,5 +1,6 @@
 * [Main](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [Basic Setup]()
-  * [Player Scene]()
+* [Basic Setup](https://github.com/CyPH3RSkULL5/MirrorNetworkingNotes/wiki/Creating-A-Basic-Networked-Scene)
+  * [Basic Scene](https://github.com/CyPH3RSkULL5/MirrorNetworkingNotes/wiki/Creating-A-Basic-Networked-Scene)
+  * [Player Movement]()
 * [Networking]()
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
