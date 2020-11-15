@@ -19,7 +19,7 @@ Download:(other project link with sprites) for some basic assets
 
 Once this last part is done you can build a client and connect on your LAN. Congrats you have just successfully made a multiplayer game! While we have this working there are still some issues like players spawning on top of each other and no gameplay. The next page will instruct how to make a player controller and we can code in movement.
 
-[link to networked player controller script]
+[Networked Player Controller](https://github.com/CyPH3RSkULL5/MirrorNetworkingNotes/wiki/Networked-Player-Controller)
 
 
 
